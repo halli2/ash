@@ -44,9 +44,15 @@ pub mod amd {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -170,9 +176,15 @@ pub mod amd {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -265,9 +277,15 @@ pub mod amd {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -356,9 +374,15 @@ pub mod amd {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -444,9 +468,15 @@ pub mod amd {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -510,9 +540,15 @@ pub mod amdx {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -718,9 +754,15 @@ pub mod android {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -859,9 +901,15 @@ pub mod android {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -1125,9 +1173,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -1271,9 +1325,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -1502,9 +1562,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -1815,9 +1881,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -1950,9 +2022,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -2082,9 +2160,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -2266,9 +2350,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -2553,9 +2643,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -2634,9 +2730,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -2704,9 +2806,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -2866,9 +2974,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -2999,9 +3113,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -3201,9 +3321,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -3434,9 +3560,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -3615,9 +3747,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -3690,9 +3828,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -3762,9 +3906,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -4058,9 +4208,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -4229,9 +4385,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -4310,9 +4472,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -4483,9 +4651,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -4618,9 +4792,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -4685,9 +4865,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -4991,9 +5177,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -5129,9 +5321,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -5213,9 +5411,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -5380,9 +5584,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -5478,9 +5688,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -5567,9 +5783,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -5712,9 +5934,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -5801,9 +6029,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -5907,9 +6141,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -6254,9 +6494,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -6364,9 +6610,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -7073,9 +7325,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -7186,9 +7444,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -8390,9 +8654,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -8466,9 +8736,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -8719,9 +8995,15 @@ pub mod ext {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -8860,9 +9142,15 @@ pub mod fuchsia {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -8953,9 +9241,15 @@ pub mod fuchsia {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -9045,9 +9339,15 @@ pub mod fuchsia {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -9289,9 +9589,15 @@ pub mod google {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -9412,9 +9718,15 @@ pub mod huawei {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -9501,9 +9813,15 @@ pub mod huawei {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -9569,9 +9887,15 @@ pub mod huawei {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -9694,9 +10018,15 @@ pub mod intel {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -10154,9 +10484,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -10573,9 +10909,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -11172,9 +11514,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -11435,9 +11783,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -11519,9 +11873,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -11877,9 +12237,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -12064,9 +12430,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -12279,9 +12651,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -12372,9 +12750,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -12544,9 +12928,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -12633,9 +13023,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -12717,9 +13113,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -12834,9 +13236,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -12981,9 +13389,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -13111,9 +13525,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -13255,9 +13675,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -13345,9 +13771,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -13510,9 +13942,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -13862,9 +14300,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -13983,9 +14427,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -14404,9 +14854,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -14627,9 +15083,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -14719,9 +15181,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -14814,9 +15282,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -14883,9 +15357,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -15051,9 +15531,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -15229,9 +15715,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -15298,9 +15790,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -15417,9 +15915,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -15489,9 +15993,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -15599,9 +16109,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -15751,9 +16267,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -15868,9 +16390,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -16041,9 +16569,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -16128,9 +16662,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -16359,9 +16899,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -16520,9 +17066,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -16594,9 +17146,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -16723,9 +17281,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -16867,9 +17431,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -17138,9 +17708,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -17267,9 +17843,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -17344,9 +17926,15 @@ pub mod khr {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -17874,9 +18462,15 @@ pub mod nv {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -17950,9 +18544,15 @@ pub mod nv {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -18075,9 +18675,15 @@ pub mod nv {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -18188,9 +18794,15 @@ pub mod nv {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -18541,9 +19153,15 @@ pub mod nv {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -18671,9 +19289,15 @@ pub mod nv {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -18763,9 +19387,15 @@ pub mod nv {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -18994,9 +19624,15 @@ pub mod nv {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -19196,9 +19832,15 @@ pub mod nv {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -19376,9 +20018,15 @@ pub mod nv {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -19536,9 +20184,15 @@ pub mod nv {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -19613,9 +20267,15 @@ pub mod nv {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -19708,9 +20368,15 @@ pub mod nv {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -19799,9 +20465,15 @@ pub mod nv {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -19983,9 +20655,15 @@ pub mod nv {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -20132,9 +20810,15 @@ pub mod nv {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -20322,9 +21006,15 @@ pub mod nvx {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -20469,9 +21159,15 @@ pub mod nvx {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -20609,9 +21305,15 @@ pub mod qcom {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -20839,9 +21541,15 @@ pub mod qnx {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }
@@ -20928,9 +21636,15 @@ pub mod valve {
         }
         impl Device {
             pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+            }
+            pub fn load_with(
+                get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                device: &crate::Device,
+            ) -> Self {
                 let handle = device.handle;
                 let fp = DeviceFn::load(|name| unsafe {
-                    core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
+                    core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
                 });
                 Self { handle, fp }
             }

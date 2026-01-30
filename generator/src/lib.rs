@@ -1357,36 +1357,45 @@ pub fn generate_extension_commands<'a>(
         );
         let doc = format!("{full_extension_name} device-level functions");
 
-        (fp, quote! {
-            #[doc = #doc]
-            #[derive(Clone)]
-            pub struct Device {
-                pub(crate) fp: DeviceFn,
-                pub(crate) handle: crate::vk::Device,
-            }
-
-            impl Device {
-                pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
-                    let handle = device.handle;
-                    let fp = DeviceFn::load(|name| unsafe {
-                        core::mem::transmute(instance.get_device_proc_addr(handle, name.as_ptr()))
-                    });
-                    Self { handle, fp }
+        (
+            fp,
+            quote! {
+                #[doc = #doc]
+                #[derive(Clone)]
+                pub struct Device {
+                    pub(crate) fp: DeviceFn,
+                    pub(crate) handle: crate::vk::Device,
                 }
 
-                #[inline]
-                pub fn fp(&self) -> &DeviceFn {
-                    &self.fp
+                impl Device {
+                    pub fn load(instance: &crate::Instance, device: &crate::Device) -> Self {
+                        Self::load_with(instance.instance_fn_1_0.get_device_proc_addr, device)
+                    }
+                    pub fn load_with(
+                        get_device_proc_addr: PFN_vkGetDeviceProcAddr,
+                        device: &crate::Device
+                    ) -> Self {
+                        let handle = device.handle;
+                        let fp = DeviceFn::load(|name| unsafe {
+                            core::mem::transmute(get_device_proc_addr(handle, name.as_ptr()))
+                        });
+                        Self { handle, fp }
+                    }
+
+                    #[inline]
+                    pub fn fp(&self) -> &DeviceFn {
+                        &self.fp
+                    }
+
+                    #[inline]
+                    pub fn device(&self) -> crate::vk::Device {
+                        self.handle
+                    }
                 }
 
-                #[inline]
-                pub fn device(&self) -> crate::vk::Device {
-                    self.handle
-                }
-            }
-
-            #table
-        })
+                #table
+            },
+        )
     });
 
     let (raw_device_fp, hl_device_fp) = device_fp.map_or((None, None), |(a, b)| (Some(a), Some(b)));
